@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PDF-Viewer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div id="app">
+        <div id="toolbar">
+            <button id="open-btn">PDFを開く</button>
+            <div id="page-controls">
+                <button id="prev-page" disabled>← 前</button>
+                <span id="page-info">-/-</span>
+                <button id="next-page" disabled>次 →</button>
+            </div>
+            <div id="zoom-controls">
+                <button id="zoom-out">-</button>
+                <span id="zoom-level">100%</span>
+                <button id="zoom-in">+</button>
+                <button id="fit-height">高さに合わせる</button>
+            </div>
+        </div>
+
+        <div id="viewer-container">
+            <div id="canvas-wrapper">
+                <canvas id="pdf-canvas"></canvas>
+            </div>
+            <div id="loading" class="hidden">読み込み中...</div>
+            <div id="error" class="hidden"></div>
+        </div>
+    </div>
+
+    <script type="module" src="main.js"></script>
+</body>
+
+</html>
